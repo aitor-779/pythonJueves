@@ -56,3 +56,4 @@ print(str(list(x)))     #imprime un string con la forma de una lista de x, NO ES
 
 
 print("Ejemplo 6")
+print("Ejercicio 7")
