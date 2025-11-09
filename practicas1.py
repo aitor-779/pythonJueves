@@ -1,0 +1,5 @@
+print("ejercicio1")
+a=int(input("ingrese un numero"))
+print(a*2)
+print(a/2)
+print(a/2)
